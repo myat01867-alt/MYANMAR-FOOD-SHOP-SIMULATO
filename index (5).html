@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Myanmar Food Shop Simulator</title>
+<meta name="description" content="မုန့်ဟင်းခါးဆိုင်ကို ရွှေတိဂုံအနီးမှာ ဖွင့်ပြီး ချက်၊ ရောင်း၊ ချဲ့ထွင်တဲ့ 3D ဂိမ်း">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#21140d;--card:#33200f;--ink:#f6ecd8;--mute:#cdb892;--gold:#f0b838;--red:#c8402a;--line:rgba(240,184,56,.25)}
+@media (prefers-color-scheme:light){:root{--bg:#fbf4e4;--card:#fffaf0;--ink:#2e1c0e;--mute:#6d5638;--gold:#b87208;--red:#b8321e;--line:rgba(120,80,20,.25)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Myanmar","Myanmar Text",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{font-weight:700;color:var(--gold);letter-spacing:.02em}
+button.lang{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.hero{display:grid;gap:22px;align-items:center;padding:12px 0 36px}
+@media(min-width:760px){.hero{grid-template-columns:1fr 1.15fr;padding:30px 0 56px}}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.25;margin:0 0 10px}
+h1 em{color:var(--gold);font-style:normal}
+.lead{color:var(--mute);margin:0 0 20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+a.btn{display:inline-block;padding:13px 24px;border-radius:12px;background:var(--gold);color:#2a1a10;font-weight:700;text-decoration:none}
+a.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+.hero img{width:100%;border-radius:16px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.35);display:block}
+h2{font-size:26px;margin:44px 0 14px;border-left:4px solid var(--red);padding-left:12px}
+.grid{display:grid;gap:14px}
+@media(min-width:620px){.grid.g2{grid-template-columns:1fr 1fr}.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--gold)}.card p{margin:0;color:var(--mute);font-size:15.5px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figure img{width:100%;display:block}figcaption{padding:10px 14px;color:var(--mute);font-size:14.5px}
+ol.steps{padding-left:22px}ol.steps li{margin:8px 0}
+footer{margin:56px 0 28px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.en{display:none}html[lang=en] .en{display:revert}html[lang=en] .my{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">🍜 Myanmar Food Shop</div><button class="lang" id="lang" type="button">English</button></header>
+
+<section class="hero">
+  <div>
+    <h1><span class="my">ရွှေတိဂုံအနီးက <em>မုန့်ဟင်းခါးဆိုင်</em> ကို ကိုယ်တိုင်ဖွင့်မယ်</span><span class="en">Open your own <em>Mohinga shop</em> near Shwedagon</span></h1>
+    <p class="lead"><span class="my">ချက်၊ ရောင်း၊ ဈေးဝယ်၊ ဆိုင်ချဲ့ထွင်ပြီး ရန်ကုန်လမ်းမပေါ်က ဧည့်သည်တွေကို ဧည့်ခံပါ။ 3D ဂိမ်းပါ၊ ဖုန်းမှာ တန်းကစားလို့ရတယ်။ အခမဲ့။</span><span class="en">Cook, serve, shop at the market and grow your stall while Yangon streams past. A real 3D game that runs in your phone's browser. Free.</span></p>
+    <div class="cta"><a class="btn" href="play.html"><span class="my">အခုကစားမယ်</span><span class="en">Play now</span></a><a class="btn alt" href="#how"><span class="my">ဖုန်းမှာ app လိုထည့်ပုံ</span><span class="en">Add it to your phone</span></a></div>
+  </div>
+  <img src="shot-dishes.jpg" alt="Serving Mohinga and Shan tofu in the 3D shop" width="960" height="540">
+</section>
+
+<h2><span class="my">ဘာတွေ လုပ်ရမလဲ</span><span class="en">What you do</span></h2>
+<div class="grid g3">
+  <div class="card"><h3><span class="my">ချက်ပြုတ်ရင်း လက်နဲ့ထိ</span><span class="en">Hands-on cooking</span></h3><p><span class="my">ဟင်းရည်ကို လက်ချောင်းနဲ့ ဝိုင်းပတ်မွှေ၊ လောင်းတဲ့အခါ အစိမ်းရောင်ထဲမှာ လွှတ်ပါ။</span><span class="en">Stir the broth by circling a finger and pour it just right.</span></p></div>
+  <div class="card"><h3><span class="my">ဈေးထဲ ဈေးဆစ်</span><span class="en">A 3D market</span></h3><p><span class="my">ဈေးသည်တွေနဲ့ ရင်းနှီးပြီး ဈေးဆစ်ဝယ်ပါ။ ဟင်းပစ္စည်း မကုန်စေနဲ့။</span><span class="en">Befriend stallholders and haggle for the best ingredients.</span></p></div>
+  <div class="card"><h3><span class="my">ဧည့်သည်တွေရဲ့ ဇာတ်လမ်း</span><span class="en">Regulars with stories</span></h3><p><span class="my">ဦးဘ၊ ဒေါ်နု… ခင်မင်လာတာနဲ့အမျှ ကိုယ့်ဇာတ်လမ်း ပြောပြကြမယ်။</span><span class="en">Befriend the regulars and unlock their stories.</span></p></div>
+  <div class="card"><h3><span class="my">အလှဆင်၊ ကြောင်၊ ခွေး</span><span class="en">Decor and pets</span></h3><p><span class="my">ပန်းအိုး၊ မီးပုံး၊ ထီး ချပါ။ မိုးမိုးကြောင်၊ ကျားကျားခွေးကို မွေးပါ။</span><span class="en">Place vases, lanterns and parasols. Adopt a shop cat and dog.</span></p></div>
+  <div class="card"><h3><span class="my">ဆိုင်ခွဲ၊ ဝန်ထမ်း</span><span class="en">Staff and a branch</span></h3><p><span class="my">အင်းလျားကန်ဘေးမှာ ဆိုင်ခွဲဖွင့်ပြီး ကိုယ်မရှိလည်း ရောင်းချနိုင်ပါတယ်။</span><span class="en">Hire help and open a second shop by Inya Lake.</span></p></div>
+  <div class="card"><h3><span class="my">နေ့၊ ညနဲ့ ရာသီဥတု</span><span class="en">Day, night and weather</span></h3><p><span class="my">မိုးရွာရင် လက်ဖက်ရည်ရောင်းကောင်း၊ နေပူရင် ရွှေရင်အေး။ ပွဲတော်တွေလည်း ရှိတယ်။</span><span class="en">Rain sells tea, heat sells cold desserts. Festivals too.</span></p></div>
+</div>
+
+<h2><span class="my">ပုံတွေ</span><span class="en">Screenshots</span></h2>
+<div class="grid g2">
+  <figure><img loading="lazy" src="shot-cooking.jpg" alt="Pouring the broth"><figcaption><span class="my">ဟင်းရည်လောင်းခြင်း</span><span class="en">Pouring the broth</span></figcaption></figure>
+  <figure><img loading="lazy" src="shot-busker.jpg" alt="The saung harp player"><figcaption><span class="my">စောင်းတီးဂီတသမား</span><span class="en">The saung harp player</span></figcaption></figure>
+  <figure><img loading="lazy" src="shot-decor.jpg" alt="A decorated shop"><figcaption><span class="my">အလှဆင်ထားတဲ့ ဆိုင်</span><span class="en">A decorated shop</span></figcaption></figure>
+  <figure><img loading="lazy" src="shot-pets.jpg" alt="The shop cat and dog"><figcaption><span class="my">ဆိုင်က ကြောင်နဲ့ ခွေး</span><span class="en">The shop cat and dog</span></figcaption></figure>
+</div>
+
+<h2 id="how"><span class="my">ဖုန်းမှာ app လို ထည့်နည်း</span><span class="en">Add it to your phone</span></h2>
+<div class="card">
+<ol class="steps">
+  <li><span class="my">Chrome နဲ့ <b>အခုကစားမယ်</b> ကိုနှိပ်ပါ။ ဖွင့်ဖို့ အင်တာနက် လိုပါတယ်။</span><span class="en">Open <b>Play now</b> in Chrome (internet needed to open it).</span></li>
+  <li><span class="my">Chrome ရဲ့ ⋮ menu → <b>Add to Home screen</b> (ပင်မစာမျက်နှာသို့ ထည့်ရန်) ကိုနှိပ်ပါ။</span><span class="en">Tap Chrome's ⋮ menu, then <b>Add to Home screen</b>.</span></li>
+  <li><span class="my">ဖုန်းကို အလျားလိုက် လှည့်ပြီး ကစားပါ။ သိမ်းဆည်းထားတာတွေကို ဖုန်းထဲမှာပဲ သိမ်းပါတယ်။</span><span class="en">Turn the phone sideways and play. Your progress is saved on the phone.</span></li>
+</ol>
+</div>
+
+<footer>
+  <span class="my">ဂိမ်းထဲက အချက်အလက်တွေ ကိုယ့်ဖုန်းထဲမှာပဲ သိမ်းပါတယ်။ ဒီဂိမ်းကို Claude နဲ့ ဖန်တီးထားပါတယ်။</span>
+  <span class="en">Your save stays on your phone. Made with Claude.</span>
+</footer>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('lang'),h=document.documentElement,k='mfsSiteLang';
+  function set(l){h.lang=l;b.textContent=l==='my'?'English':'မြန်မာ';try{localStorage.setItem(k,l)}catch(e){}}
+  var s='my';try{s=localStorage.getItem(k)||'my'}catch(e){}
+  set(s);b.onclick=function(){set(h.lang==='my'?'en':'my')};
+})();
+</script>
+</body>
+</html>
